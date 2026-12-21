@@ -6,7 +6,7 @@ import { BlogDropdown } from "@/components/BlogDropdown";
 import { ServicesDropdown } from "@/components/ServicesDropdown";
 import { resetGlare, trackGlare } from "@/components/ui/glare";
 import { motion } from "framer-motion";
-import { LogIn, Menu, X } from "lucide-react";
+import { LogIn, Menu, Store, X } from "lucide-react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState, type ReactNode } from "react";
@@ -97,6 +97,10 @@ export function Navbar() {
 
         <div className="hidden items-center gap-2 lg:flex">
           <ThemeToggle />
+          <Button variant="outline" size="sm" href="/merchantOnboarding">
+            <Store size={16} />
+            Become a Merchant
+          </Button>
           <Button variant="outline" size="sm" href="/app">
             <LogIn size={16} />
             Excro Login
@@ -150,6 +154,10 @@ export function Navbar() {
               Contact
             </Link>
             <div className="mt-4 flex flex-col gap-3 [&>*]:w-full [&_a]:w-full">
+              <Button variant="secondary" href="/merchantOnboarding">
+                <Store size={16} />
+                Become a Merchant
+              </Button>
               <Button variant="secondary" href="/app">
                 <LogIn size={16} />
                 Excro Login

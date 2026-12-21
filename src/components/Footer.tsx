@@ -63,6 +63,11 @@ export function Footer() {
                 </a>
               </li>
               <li>Bengaluru, India</li>
+              <li>
+                <Link href="/merchantOnboarding" className="font-medium text-primary hover:underline">
+                  Merchant Onboarding →
+                </Link>
+              </li>
             </ul>
           </div>
         </div>
