@@ -13,9 +13,9 @@ export default function MerchantOnboardingPage() {
   return (
     <SiteShell>
       <PageHeader
-        title="Merchant Onboarding"
+        title="Sales Inquiry"
         description="Tell us about your business and upload your KYC documents. Our team verifies applications within 2 business days."
-        breadcrumbs={[{ label: "Home", href: "/" }, { label: "Merchant Onboarding" }]}
+        breadcrumbs={[{ label: "Home", href: "/" }, { label: "Sales Inquiry" }]}
         pills={["Bank-grade security", "~10 minutes to complete", "Verified in 2 business days"]}
       />
 

@@ -21,9 +21,9 @@ export const CONTACT_INFO = {
 };
 
 export const STATS = [
-  { value: 15000, suffix: "+", label: "Transactions Protected" },
+  { value: "15L", suffix: "+", label: "Transactions Protected" },
   { value: 99.9, suffix: "%", label: "Platform Availability", decimals: 1 },
-  { value: 500, prefix: "₹", suffix: " Cr", label: "Transaction Volume" },
+  { value: "500", prefix: "₹", suffix: " Cr", label: "Monthly Transaction Volume" },
   { value: 24, suffix: "×7", label: "Support" },
 ];
 

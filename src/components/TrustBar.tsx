@@ -17,7 +17,7 @@ export function TrustBar() {
                 <div className="mx-auto mb-3 h-1 w-8 rounded-full bg-primary/20 transition-all group-hover:w-12 group-hover:bg-primary " />
                 <p className="text-3xl font-bold text-white md:text-4xl ">
                   <AnimatedCounter
-                    value={stat.value}
+                    value={Number(stat.value)}
                     prefix={stat.prefix}
                     suffix={stat.suffix}
                     decimals={stat.decimals}

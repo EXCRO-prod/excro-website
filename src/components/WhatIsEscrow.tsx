@@ -44,9 +44,10 @@ export function WhatIsEscrow() {
       <div className="pointer-events-none absolute right-0 top-1/2 h-96 w-96 -translate-y-1/2 rounded-full bg-blue-50 blur-3xl" />
       <div className="container-max relative pt-5">
         <SectionHeader
-          label="What is Escrow?"
-          title="Trust is fragile. Escrow makes it secure."
-          description="In today's digital economy, payment fraud is real — especially in high-value or unfamiliar transactions."
+          label="Escrow is Secure"
+          title="What is Escrow?"
+          description="Trust is fragile. Escrow makes it secure."
+          // description="In today's digital economy, payment fraud is real — especially in high-value or unfamiliar transactions."
         />
 
         <div className="grid gap-8 lg:grid-cols-2">
